@@ -1,0 +1,84 @@
+<style>
+    /* CSS for the red notification badge */
+    .cart-badge {
+        position: absolute;
+        top: -8px;
+        right: -10px;
+        background-color: #ef4444; /* Red color */
+        color: white;
+        font-size: 0.7rem;
+        font-weight: 700;
+        min-width: 18px;
+        height: 18px;
+        padding: 0 5px;
+        border-radius: 10px;
+        border: 2px solid #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        z-index: 10;
+    }
+
+    /* Animation class: This makes the badge "pop" when a new item is added */
+    .cart-badge.bump {
+        transform: scale(1.3);
+    }
+</style>
+
+<nav class="nav">
+      <span class="brand">
+          <a href="/" style="text-decoration: none; color: white; display: flex; align-items: center; gap: 10px;">
+              <i class="bi bi-cpu-fill" style="color: var(--accent-color);"></i> Silicon Solutions
+          </a>
+      </span>
+
+      <ul>
+        <li>
+            <a href="/">
+                <i class="bi bi-house-door"></i> Home
+            </a>
+        </li>
+        <li>
+            <!-- Added ID to the anchor for easier targeting if needed -->
+            <a href="/cart" style="position: relative; display: inline-flex; align-items: center;">
+                <i class="bi bi-cart3"></i> Cart
+                
+                <!-- UPDATED BADGE LOGIC -->
+                <!-- We use flex instead of block to center the number -->
+                <span id="cart-badge" 
+                      class="cart-badge"
+                      style="display: @(Model.cartCount > 0 ? 'flex' : 'none');">
+                    @(Model.cartCount > 0 ? Model.cartCount : "")
+                </span>
+            </a>
+        </li>
+        
+        @if(Model.authenticated){
+            <li>
+                <a href="/logout" style="background-color: var(--danger-color); color: white;">
+                    <i class="bi bi-box-arrow-right"></i> Logout
+                </a>
+            </li>
+        }
+        else
+        {
+            <li>
+                <a href="/register">
+                    <i class="bi bi-person-plus"></i> Register
+                </a>
+            </li> 
+            <li>
+                <a href="/login">
+                    <i class="bi bi-box-arrow-in-right"></i> Login
+                </a>
+            </li> 
+            <li>
+                <a href="/admin">
+                    <i class="bi bi-speedometer2"></i> Admin
+                </a>
+            </li> 
+        }
+      </ul>
+</nav>

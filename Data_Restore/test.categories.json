@@ -1,0 +1,209 @@
+[{
+  "_id": {
+    "$oid": "692a700e7999716345a38582"
+  },
+  "categoryname": "Desktop PC",
+  "subcategories": [
+    {
+      "subcategoryname": "All In One PC",
+      "default": [],
+      "_id": {
+        "$oid": "692a700e7999716345a38583"
+      }
+    },
+    {
+      "subcategoryname": "Mini PC",
+      "default": [],
+      "_id": {
+        "$oid": "692a700e7999716345a38584"
+      }
+    },
+    {
+      "subcategoryname": "Brand Desktop PC",
+      "default": [],
+      "_id": {
+        "$oid": "692a700e7999716345a38585"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a75de7999716345a3860c"
+  },
+  "categoryname": "Desktop Component",
+  "subcategories": [
+    {
+      "subcategoryname": "Processor",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a3860d"
+      }
+    },
+    {
+      "subcategoryname": "Motherboard",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a3860e"
+      }
+    },
+    {
+      "subcategoryname": "Desktop Ram",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a3860f"
+      }
+    },
+    {
+      "subcategoryname": "Optical Device",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a38610"
+      }
+    },
+    {
+      "subcategoryname": "Graphics Card",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a38611"
+      }
+    },
+    {
+      "subcategoryname": "Power Supply",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a38612"
+      }
+    },
+    {
+      "subcategoryname": "Casing",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a38613"
+      }
+    },
+    {
+      "subcategoryname": "Keyboard",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a38614"
+      }
+    },
+    {
+      "subcategoryname": "Mouse",
+      "default": [],
+      "_id": {
+        "$oid": "692a75de7999716345a38615"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a781491aa9e283c371a90"
+  },
+  "categoryname": "Storage",
+  "subcategories": [
+    {
+      "subcategoryname": "HDD",
+      "default": [],
+      "_id": {
+        "$oid": "692a781491aa9e283c371a91"
+      }
+    },
+    {
+      "subcategoryname": "SSD",
+      "default": [],
+      "_id": {
+        "$oid": "692a781491aa9e283c371a92"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b0171d60abe5021fc4642"
+  },
+  "categoryname": "Server",
+  "subcategories": [
+    {
+      "subcategoryname": "Rack Server",
+      "_id": {
+        "$oid": "692b0171d60abe5021fc4643"
+      }
+    },
+    {
+      "subcategoryname": "Tower Server",
+      "_id": {
+        "$oid": "692b0171d60abe5021fc4644"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b0803d60abe5021fc46ce"
+  },
+  "categoryname": "Monitor",
+  "subcategories": [
+    {
+      "subcategoryname": "Acer",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46cf"
+      }
+    },
+    {
+      "subcategoryname": "Apple",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46d0"
+      }
+    },
+    {
+      "subcategoryname": "Asus",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46d1"
+      }
+    },
+    {
+      "subcategoryname": "BenQ",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46d2"
+      }
+    },
+    {
+      "subcategoryname": "Dell",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46d3"
+      }
+    },
+    {
+      "subcategoryname": "Gigabyte",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46d4"
+      }
+    },
+    {
+      "subcategoryname": "HP",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46d5"
+      }
+    },
+    {
+      "subcategoryname": "LG",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46d6"
+      }
+    },
+    {
+      "subcategoryname": "Samsung",
+      "_id": {
+        "$oid": "692b0803d60abe5021fc46d7"
+      }
+    }
+  ],
+  "__v": 0
+}]

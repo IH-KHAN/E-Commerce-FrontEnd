@@ -1,0 +1,481 @@
+[{
+  "_id": {
+    "$oid": "692a70787999716345a38588"
+  },
+  "name": "Dell Vostro 3888 MT",
+  "price": 66000,
+  "description": "Brand - Dell, Model - Dell Vostro 3888 MT, Processor Brand - Intel, Processor Generation - 10th, Processor Type - Core i7, Processor Model - Core i7 10700, Processor Base Frequency - 2.90GHz, Processor Max Turbo Frequency - 4.80GHz, Processor Core - 8, Processor Thread - 16, Processor Cache - 16MB, Chipset - Intel B460, Memory (RAM) - 8GB, Memory Type - DDR4, Memory Bus (MHz) - 3200MHz, Total Memory Slot - 2, Max Memory Support - 32GB, Optane Memory - Yes, HDD - No, Installed HDD Type - No, RPM - No HDD, SSD - 512GB SSD, Installed SSD Type - NVMe PCIe, Optical Device - DVD RW, Expansion Slots - 1 x full-height Gen 3 PCIe x16, 2 x full-height PCIex1 slot, Multimedia Card Slot - No, Graphics Chipset - Intel UHD Graphics 630, Graphics Memory Accessibility - Integrated, Graphics Memory - Shared, Graphics Memory Type - Not Applicable, LAN - 1 x RJ-45 port 10/100/1000 Mbps, WiFi - Yes, Bluetooth - Yes, USB Port - 2 x USB 2.0 Gen 1 Type-A, 2 x USB 3.2 Gen 1 Type-A (Front), 2 x USB 2.0 Gen 1 Type-A, 2 x USB 3.2 Gen 1 Type-A (Rear), USB C/Thunderbolt Port - No, HDMI Port - 1, DP Port - No, Mini DP Port - No, D-SUB/VGA Port - 1, DVI Port - No, Audio Port - Combo (Front), 1 x Line out (Rear), Audio Chipset - Realtek ALC3246, Speaker (Built-in) - No, Monitor - No Monitor, Keyboard - USB Keyboard, Mouse - USB Mouse, Power Supply - 260W, Security Lock Slot - Kensington Lock, Operating System - Free-Dos, Dimension - 324.3 x 154 x 293mm, Weight - 4.93 kg, Body Color - Black, Form Factor - Mid Tower, Warranty - 3 Year (Box Mandatory While Claiming), Country of Origin - USA, Made in/ Assemble - China",
+  "picture": "1605a76719a9dbb9323c43a00.webp",
+  "categoryid": "692a700e7999716345a38582",
+  "subcategoryid": "692a700e7999716345a38585",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a70bb7999716345a3858a"
+  },
+  "name": "ASUS ExpertCenter D7 D700TC",
+  "price": 44000,
+  "description": "Brand - Asus, Model - Asus ExpertCenter D7 D700TC, Processor Brand - Intel, Processor Generation - 10th Gen, Processor Type - Core i3, Processor Model - Core i3 10100, Processor Base Frequency - 3.60GHz, Processor Max Turbo Frequency - 4.30GHz, Processor Core - 4, Processor Thread - 8, Processor Cache - 6MB, Chipset - Intel B560, Memory (RAM) - 4GB, Installed Memory Details - 1 x 4GB Removable, Memory Type - DDR4, Memory Bus (MHz) - 3200MHz, Total Memory Slot - 4, Empty Memory Slot - 3, Max Memory Support - 128GB, Optane Memory - No, Optane Memory Slot - No, HDD - 1TB, Installed HDD Type - SATA, RPM - 7200RPM, HDD Expansion Slot - Not Specified, SSD - No, Installed SSD Type - No, M.2 Expansion Slot - 2 x M.2 connector for storage, 2.5 Inch Bay/Slot - No, 3.5 Inch Bay/Slot - 1, Optical Device - No-ODD, Expansion Slots - 1 x PCIe 4.0 x 16, 2 x PCIe 3.0 x 1, Multimedia Card Slot - Not Specified, Supported Multimedia Card - Not Specified, Graphics Chipset - Intel UHD Graphics 630, Graphics Memory Accessibility - Integrated, Graphics Memory - Shared, Graphics Memory Type - Not Applicable, LAN - 1 x RJ-45 port 10/100/1000 Mbps, WiFi - Yes, Bluetooth - Yes, USB Port - 2 x USB 2.0 Type-A, 4 x USB 3.2 Gen 1 Type-A (Rear), 2 x USB 2.0 Type-A, 1 x USB 3.2 Gen 2 Type-A (Front), USB C/Thunderbolt Port - 1 x USB 3.2 Gen 1 Type-C (Front), HDMI Port - 1, DP Port - 2, Mini DP Port - No, D-SUB/VGA Port - No, DVI Port - No, Audio Port - 3 x Audio Jack (Rear), 1 x Headphone, 1 x Microphone (Front), Audio Chipset - High Definition 7.1 Channel Audio, Speaker (Built-in) - No, Monitor - No Monitor, Keyboard - USB Keyboard, Mouse - USB Mouse, Power Supply - 200W, TPM - Firmware TPM, Security Lock Slot - 1 x Kensington lock slot, Operating System - Free DOS, Preloaded Application - MyASUS, Dimension - 176.6 x 393.0 x 385.0mm, Weight - 07.70 kg, Body Color - Black, Specialty - Military grade US MIL-STD 810H military-grade standard Certified Capacitors grade 100% Japanese solid capacitors for maximum longevity., Others - 7.1 Channel High Definition Audio, 1x Padlock loop, 2x PS2, 6 x SATA 6.0Gb/s ports., Package Contents - Not Specified, Form Factor - Tower, Warranty - 3 Year (Box Mandatory While Claiming), Part No - N3101000120, Country of Origin - Taiwan, Made in/ Assemble - China",
+  "picture": "1605a76719a9dbb9323c43a01.webp",
+  "categoryid": "692a700e7999716345a38582",
+  "subcategoryid": "692a700e7999716345a38585",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a71277999716345a3858c"
+  },
+  "name": "Apple Mac Mini",
+  "price": 78000,
+  "description": "The Apple Mac mini with M4 Chip is a compact, yet powerful desktop PC that delivers excellent performance for various computing tasks. This mini PC ensures fast data processing and ample storage for your needs. Its sleek silver design makes it an ideal addition to any home or office setup, while the Apple M4 chip powers the Mac mini to perform tasks like editing videos, running multiple applications, and browsing smoothly. Tthis Mac mini offers speed, reliability, and efficiency in a compact form.",
+  "picture": "1605a76719a9dbb9323c43a02.webp",
+  "categoryid": "692a700e7999716345a38582",
+  "subcategoryid": "692a700e7999716345a38584",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a71737999716345a3858e"
+  },
+  "name": "Value Top AIO GS70HB",
+  "price": 61580,
+  "description": "The Value Top AIO GS70HB is a smart and stylish all-in-one computer designed for modern users. It comes with the powerful 12th Gen Intel Core i3-1215U processor that delivers smooth and fast performance for daily work, study, or entertainment. The 27-inch Full HD IPS display gives bright, sharp, and colorful visuals for a great viewing experience. With 16GB DDR4 RAM and a 256GB SSD, it ensures quick multitasking and fast system boot-up. Its clean black design makes any workspace look elegant and professional.",
+  "picture": "1605a76719a9dbb9323c43a03.webp",
+  "categoryid": "692a700e7999716345a38582",
+  "subcategoryid": "692a700e7999716345a38583",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a71d97999716345a38590"
+  },
+  "name": "MSI PRO AP241Z 5M",
+  "price": 88900,
+  "description": "Windows 11 Home- MSI recommends Windows 11 Pro for business 23.8\" IPS Grade Panel LED Backlight (1920 x 1080 FHD) AMD Ryzen 5000 Series processors with DDR4 memory MSI Anti-Flicker & Less Blue Light technologies protect users' eyes 178° wide viewing angle screen FW TPM design secures your confidential data with encryption keys Assemble and disassemble the stand with tool less design Silent PRO Cooling System: Server Grade Thermal Module ensures a silent and stable operation with a longer life cycle",
+  "picture": "1605a76719a9dbb9323c43a04.webp",
+  "categoryid": "692a700e7999716345a38582",
+  "subcategoryid": "692a700e7999716345a38583",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a7a6e098174a8ec8890c6"
+  },
+  "name": "AMD Ryzen Threadripper 1900X",
+  "price": 55800,
+  "description": "For decades AMD has pioneered technology to push the limits of what AI can accomplish, so now you can experience the power of your very own, incredibly advanced Artificial Intelligence technology. Be ready to usher in the future with new capabilities that only AMD Ryzen AI can provide. It’s your key to unlock magical AI experiences on your PC.",
+  "picture": "dd320f3446becd35ea5d52600.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a3860d",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a81d010af33d3ec00e4b9"
+  },
+  "name": "NZXT N9 Z890 (Wi-Fi 7) DDR5 White",
+  "price": 61000,
+  "description": "Chipset - Intel Z890 Sockets Supported - LGA1851 Supported CPU - Intel Core Ultra Processors (Series 2) Generation - Ultra Memory Slot - 4 Memory Max. - Unmentioned Back-Connect Design - No Body Color - White",
+  "picture": "c33fa761240eba39722fb1500.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a3860e",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a873a89b2fe923c54ce1a"
+  },
+  "name": "MSI B850 GAMING PLUS",
+  "price": 28600,
+  "description": "Chipset - AMD B850 Sockets Supported - AM5 Supported CPU - Supports AMD Ryzen 9000/ 8000/ 7000 Series Desktop Processors Generation - Not Applicable Memory Slot - 4 Memory Max. - 256GB Back-Connect Design - No Body Color - White",
+  "picture": "70d95d8dc488f2d689453e300.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a3860e",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a8aec89b2fe923c54cef4"
+  },
+  "name": "Intel Core Ultra 9 285K Processor",
+  "price": 71500,
+  "description": "Generation - Ultra Processor Type. - Core Ultra 9 Turbo Frequency Max. - 5.70GHz Core - 24 Threads - 24 CPU Cache - 36MB Cpu Cooler - Not Included",
+  "picture": "70d95d8dc488f2d689453e301.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a3860d",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a8b6089b2fe923c54cf46"
+  },
+  "name": "TEAM T-Force Delta RGB 24GB DDR5 7600MHz",
+  "price": 18000,
+  "description": "Capacity (GB/TB) - 24GB RAM Type - DDR5 Bus Speed(MHz) - 7600MHz Number of Pin - 288 Pin CAS Latency - CL36-47-47-84 LED Lighting - RGB Color - White",
+  "picture": "70d95d8dc488f2d689453e302.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a3860f",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a8ecce1229a83c36484af"
+  },
+  "name": "Transcend TS8XDVDS",
+  "price": 5010,
+  "description": "Type - External DVD Writer Read Speed (CD) - 24X Read Speed (DVD) - 8X Write Speed (CD) - 24X Write Speed (DVD) - 8X",
+  "picture": "9e9e8d5c172cf6046cd4ecb00.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38610",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a8f84e1229a83c3648501"
+  },
+  "name": "TEAM T-Force Z540 1TB M.2 2280 Gaming Internal SSD",
+  "price": 18400,
+  "description": "Type - Internal SSD Storage - 1TB Form Factor (Inch) - M.2 2280 Interface(s) - PCIe Gen5x4 with NVMe Read Speed (Max.) - 11700MB/s Write Speed (Max.) - 9500MB/s Color - Black",
+  "picture": "9e9e8d5c172cf6046cd4ecb01.webp",
+  "categoryid": "692a781491aa9e283c371a90",
+  "subcategoryid": "692a781491aa9e283c371a92",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a8fdce1229a83c3648523"
+  },
+  "name": "Seagate IronWolf Pro 8TB 3.5 Inch SATA 7200RPM NAS HDD",
+  "price": 38200,
+  "description": "Type - NAS HDD Storage - 8TB Form Factor (Inch) - 3.5 Inch Interface(s) - SATA 6Gb/s RPM - 7200 RPM Data Transfer Rates - 255MB/s Color - Silver",
+  "picture": "9e9e8d5c172cf6046cd4ecb02.webp",
+  "categoryid": "692a781491aa9e283c371a90",
+  "subcategoryid": "692a781491aa9e283c371a91",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a904ee1229a83c3648595"
+  },
+  "name": "ASUS TUF Gaming GeForce RTX 5090 OC Edition 32GB GDDR7 Graphics Card",
+  "price": 453000,
+  "description": "Chipset - NVIDIA GeForce Capacity (GB/TB) - 32GB Graphics Resolution Max. - 7680 x 4320 VGA Port - No HDMI Port - 2 Display Port - 3 Multi Display Capability - Quad Display Body Color - Black & Grey",
+  "picture": "9e9e8d5c172cf6046cd4ecb03.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38611",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a90e2e1229a83c3648597"
+  },
+  "name": "SAPPHIRE PURE AMD Radeon RX 9070 XT Gaming OC 16GB GDDR6 Graphics Card",
+  "price": 98900,
+  "description": "Chipset - AMD Radeon Capacity (GB/TB) - 16GB Graphics Resolution Max. - 7680 x 4320 VGA Port - No HDMI Port - 2 Display Port - 2 Multi Display Capability - Quad Display Body Color - White",
+  "picture": "9e9e8d5c172cf6046cd4ecb04.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38611",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a9154e1229a83c36485c9"
+  },
+  "name": "ASUS ROG Thor 1200W Platinum III ARGB 1200W PG5 Full Modular PSU",
+  "price": 67000,
+  "description": "PSU Category - Full Modular Type - ATX 3.1 Maximum Power - 1200 Watt Efficiency - Unmentioned Efficiency Rating - 80 Plus Platinum Protection - OPP/ OVP/ UVP/ SCP/ OCP/ OTP Color - Black Warranty - 10 Year",
+  "picture": "9e9e8d5c172cf6046cd4ecb05.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38612",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a91bce1229a83c36485db"
+  },
+  "name": "CORSAIR AX1600i 1600W Fully Modular 80 Plus Titanium Certified Power Supply",
+  "price": 63000,
+  "description": "PSU Category - Full Modular Type - ATX12V v2.4 and EPS 2.92 Maximum Power - 1600 Watt Efficiency - 80% Efficiency Efficiency Rating - 80 Plus Titanium Protection - OVP, UVP, SCP, OTP, OPP Color - Black Warranty - 10 Year",
+  "picture": "9e9e8d5c172cf6046cd4ecb06.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38612",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a9245e1229a83c364864d"
+  },
+  "name": "ASUS ROG Strix Helios GX601 Mid Tower White ATX Gaming Casing",
+  "price": 36000,
+  "description": "Case Type - Mid Tower Optical Drive Bay - No Cooling Fan (Built-In) - 4 Lighting Fan - No Power Supply (Built-In) - No Back-Connect Supported - No Color - White",
+  "picture": "9e9e8d5c172cf6046cd4ecb07.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38613",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a9297e1229a83c364865f"
+  },
+  "name": "Lian Li O11 DYNAMIC EVO RGB Mesh Full Tower E-ATX White Gaming Desktop Case",
+  "price": 31000,
+  "description": "Case Type - Full Tower Optical Drive Bay - No Cooling Fan (Built-In) - No Lighting Fan - No Power Supply (Built-In) - No Back-Connect Supported - No Color - White",
+  "picture": "9e9e8d5c172cf6046cd4ecb08.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38613",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a9779e1229a83c36487b3"
+  },
+  "name": "Razer BlackWidow V3 Black Wired Silent Mechanical Gaming Keyboard",
+  "price": 13560,
+  "description": "Type - Mechanical Gaming Keyboard Interface - USB Language - English Lighting - Yes Mechanical (Key) - Yes Switch Type - Yellow Switch Color - Black Combo Package - Keyboard only",
+  "picture": "9e9e8d5c172cf6046cd4ecb09.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38614",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a999d1697318bb4d3d227"
+  },
+  "name": "A4TECH Bloody S98 AVIATOR RGB (Red Switch) Hot Swap Wired Mechanical Gaming Keyboard",
+  "price": 7620,
+  "description": "Type - Mechanical Gaming Keyboard Interface - USB Language - English Lighting - Yes Mechanical (Key) - Yes Switch Type - Red Switch Color - Aviator Combo Package - Keyboard only",
+  "picture": "dbe49c9bfb857f94c6b6ae900.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38614",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a9b691697318bb4d3d229"
+  },
+  "name": "Logitech MX Master 3S Graphite Bluetooth Mouse",
+  "price": 12000,
+  "description": "Type - Wireless Mouse Connection Type - Wireless Interface - Bluetooth & USB Dongle Style & Size - Ergonomic Lighting - No Click Sound - No Color - Graphite",
+  "picture": "dbe49c9bfb857f94c6b6ae901.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38615",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a9bfd1697318bb4d3d22b"
+  },
+  "name": "SteelSeries Aerox 3 RGB Wired Onyx Ultra Lightweight Gaming Mouse with AquaBarrier",
+  "price": 13130,
+  "description": "Type - Wired Gaming Mouse Connection Type - Wired Interface - USB Style & Size - Ergonomic Lighting - RGB Click Sound - Yes Color - Onyx",
+  "picture": "dbe49c9bfb857f94c6b6ae902.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38615",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a9d091697318bb4d3d2ad"
+  },
+  "name": "Razer Viper V2 Pro White Wireless Esports Gaming Mouse",
+  "price": 17500,
+  "description": "Type - Gaming Mouse Connection Type - Both Interface - USB & USB Dongle Style & Size - Regular Big Lighting - No Click Sound - Yes Color - White",
+  "picture": "dbe49c9bfb857f94c6b6ae903.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38615",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692a9dc01697318bb4d3d39f"
+  },
+  "name": "ASUS ROG NUC (2025) Intel Core Ultra 9 275HX 32GB RAM 1TB SSD Black Mini PC",
+  "price": 390000,
+  "description": "Form Factor - Mini PC Processor Type - Core Ultra 9 Processor Max Turbo Frequency - 5.40GHz RAM - 32GB Hard Disk Drive (HDD) - No Solid-State Drive (SSD) - 1TB Graphics Memory - 12GB Body Color - Black",
+  "picture": "dbe49c9bfb857f94c6b6ae904.webp",
+  "categoryid": "692a700e7999716345a38582",
+  "subcategoryid": "692a700e7999716345a38584",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692afd1818f7629caa828f75"
+  },
+  "name": "G.Skill Trident Z5 RGB 32GB DDR5 6000MHz Silver Heatsink Desktop RAM",
+  "price": 20000,
+  "description": "Capacity (GB/TB) - 32GB RAM Type - DDR5 Bus Speed(MHz) - 6000MHz Number of Pin - 288 Pin CAS Latency - 32-38-38-96 LED Lighting - RGB Color - Silver",
+  "picture": "30b43c761ae43aef083a1e300.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a3860f",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692afdad18f7629caa828f87"
+  },
+  "name": "Havit Astralforce-1 RGB Wired (Klein switch) Mechanical Gaming Keyboard",
+  "price": 26900,
+  "description": "Type - Mechanical Gaming Keyboard Interface - USB Language - English Lighting - Yes Mechanical (Key) - Yes Switch Type - Klein switch Color - Black & White Combo Package - Keyboard only",
+  "picture": "30b43c761ae43aef083a1e301.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38614",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692afef592355be5cff0bc75"
+  },
+  "name": "MSI GeForce RTX 5080 16G EXPERT OC 16GB GDDR7 Graphics Card",
+  "price": 189900,
+  "description": "Chipset - NVIDIA GeForce Capacity (GB/TB) - 16GB Graphics Resolution Max. - 7680 x 4320 VGA Port - No HDMI Port - 1 Display Port - 3 Multi Display Capability - Quad Display Body Color - Grey",
+  "picture": "0604fedc5932c72e0174e6300.webp",
+  "categoryid": "692a75de7999716345a3860c",
+  "subcategoryid": "692a75de7999716345a38611",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b01c0d60abe5021fc4658"
+  },
+  "name": "Dell PowerEdge R750XS with 2x Intel Xeon Silver 4314 2U Rack Server",
+  "price": 850000,
+  "description": "Processor Model - Intel Xeon Silver 4314 Processor Clock Speed - 2.40GHz - 3.40GHz Total Cores - 32 RAM - 64GB Hard Disk Drive (HDD) - 2 x 2.4TB Installed HDD Type - SAS 12Gbps Solid-State Drive (SSD) - No Body Color - Black & Gray",
+  "picture": "d6b6ca219edc394ce18e6d600.webp",
+  "categoryid": "692b0171d60abe5021fc4642",
+  "subcategoryid": "692b0171d60abe5021fc4643",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b0241d60abe5021fc466c"
+  },
+  "name": "Dell PowerEdge T360 with 1x Intel Xeon E-2468 Processor Tower Server",
+  "price": 640000,
+  "description": "Processor Model - Intel Xeon E-2468 Processor Clock Speed - 2.60GHz - 5.20GHz Total Cores - 8 RAM - 128GB Hard Disk Drive (HDD) - 3 x 2.4TB Installed HDD Type - SAS Solid-State Drive (SSD) - 960GB Installed SSD Type - SATA Body Color - Black",
+  "picture": "d6b6ca219edc394ce18e6d601.webp",
+  "categoryid": "692b0171d60abe5021fc4642",
+  "subcategoryid": "692b0171d60abe5021fc4644",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b0852d60abe5021fc472a"
+  },
+  "name": "Acer Predator XB253Q F3 24.5 Inch Full HD Display",
+  "price": 28200,
+  "description": "Display Size (Inch) - 24.5 Display Resolution - 1920x1080 Panel Type - IPS Refresh Rate (Hz) - 300Hz Rotatable - Yes HDMI Port - 2 Color - Black",
+  "picture": "d6b6ca219edc394ce18e6d602.webp",
+  "categoryid": "692b0803d60abe5021fc46ce",
+  "subcategoryid": "692b0803d60abe5021fc46cf",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b08acd60abe5021fc472c"
+  },
+  "name": "Apple Pro Display XDR 32 Inch 6K Retina Display",
+  "price": 1135000,
+  "description": "Display Size (Inch) - 32 Display Resolution - 6016 x 3384 Panel Type - IPS Refresh Rate (Hz) - 60Hz Rotatable - No HDMI Port - No Color - Silver",
+  "picture": "d6b6ca219edc394ce18e6d603.webp",
+  "categoryid": "692b0803d60abe5021fc46ce",
+  "subcategoryid": "692b0803d60abe5021fc46d0",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b09c0d60abe5021fc47c4"
+  },
+  "name": "ASUS ROG Swift OLED PG49WCD 49 Inch UW-DQHD QD-OLED Display",
+  "price": 252500,
+  "description": "Display Size (Inch) - 49 Display Resolution - 5120x1440 Panel Type - OLED Refresh Rate (Hz) - 144Hz Rotatable - No HDMI Port - 1 Color - Black",
+  "picture": "d6b6ca219edc394ce18e6d604.webp",
+  "categoryid": "692b0803d60abe5021fc46ce",
+  "subcategoryid": "692b0803d60abe5021fc46d1",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b0cfed60abe5021fc49b4"
+  },
+  "name": "BenQ DesignVue PD2706UA 27 Inch 4K Professional Monitor",
+  "price": 76500,
+  "description": "Display Size (Inch) - 27 Display Resolution - 3840x2160 Panel Type - IPS Refresh Rate (Hz) - 60Hz Rotatable - Yes HDMI Port - 1 Color - Black",
+  "picture": "d6b6ca219edc394ce18e6d605.webp",
+  "categoryid": "692b0803d60abe5021fc46ce",
+  "subcategoryid": "692b0803d60abe5021fc46d2",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b175ad60abe5021fc4a46"
+  },
+  "name": "Dell Alienware 34 Inch (34.18 Inch Diagonal) 3K UWQHD QD-OLED Display",
+  "price": 275000,
+  "description": "Display Size (Inch) - 34.18 Display Resolution - 3440x1440 Panel Type - OLED Refresh Rate (Hz) - 175Hz Rotatable - No HDMI Port - 2 Color - Black & White",
+  "picture": "d6b6ca219edc394ce18e6d606.webp",
+  "categoryid": "692b0803d60abe5021fc46ce",
+  "subcategoryid": "692b0803d60abe5021fc46d3",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692b2ea5d60abe5021fc53ea"
+  },
+  "name": "LG 27GP95R-B 27 Inch UltraGear 4K UHD Gaming Monitor",
+  "price": 122700,
+  "description": "Display Size (Inch) - 27\r\nDisplay Resolution - 3840 x 2160\r\nPanel Type - IPS\r\nRefresh Rate (Hz) - 144Hz\r\nRotatable - Yes\r\nHDMI Port - 2\r\nColor - Black",
+  "picture": "d6b6ca219edc394ce18e6d607.webp",
+  "categoryid": "692b0803d60abe5021fc46ce",
+  "subcategoryid": "692b0803d60abe5021fc46d6",
+  "featured": true,
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "692ca0806d6e045404eaeeb9"
+  },
+  "name": "Samsung Odyssey Neo G9 57 Inch Curved Gaming Monitor",
+  "price": 315000,
+  "description": "Display Size (Inch) - 57\r\nDisplay Resolution - 7680 x 2160\r\nPanel Type - VA\r\nRefresh Rate (Hz) - 240Hz\r\nRotatable - No\r\nHDMI Port - 3\r\nColor - White",
+  "picture": "084858f142746a8210db33900.webp",
+  "categoryid": "692b0803d60abe5021fc46ce",
+  "subcategoryid": "692b0803d60abe5021fc46d7",
+  "featured": true,
+  "__v": 0
+}]
